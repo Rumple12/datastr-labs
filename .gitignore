@@ -1,0 +1,24 @@
+# Build outputs
+**/cmake-build-*/
+**/build/
+**/build_test/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Testing/
+.cmake/
+.ninja_*
+build.ninja
+*.exe
+*.obj
+*.o
+*.a
+*.dll
+*.pdb
+*.ilk
+
+# IDE and OS local files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
