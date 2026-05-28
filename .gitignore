@@ -22,3 +22,10 @@ build.ninja
 .vscode/
 .DS_Store
 Thumbs.db
+
+.vs/
+**/.vs/
+*.vsidx
+*.suo
+*.user
+

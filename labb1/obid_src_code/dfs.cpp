@@ -1,3 +1,9 @@
+// This file implements the depth-first search (DFS) algorithm for 
+// traversing a graph represented as an adjacency list. 
+// The DFS algorithm starts at a given node and explores 
+// as far as possible along each branch before backtracking. 
+// The function returns a vector indicating which nodes have been visited during 
+// the traversal.
 #include "dfs.h"
 
 

@@ -1,3 +1,5 @@
+// This file contains the implementation of the functions declared in reader.h
+// which are used to read a graph from a file and store it in an adjacency list format.
 #include "reader.h"
 
 #include<fstream>
@@ -23,6 +25,9 @@ token get_line_type(std::istream& is){
 }
 
 // A map to store metadata
+// metadata is information about the nodes in the graph, 
+// such as their names or descriptions, which can be used to provide more 
+// context about the nodes when analyzing the graph
 meta_t meta;
 
 // Read an edge from the input stream
@@ -48,8 +53,10 @@ adjacency_list_t parse_file(std::string filename){
     std::ifstream in(filename);
     token l;
     edge_list_t edge_list;
+	// Read the file line by line and process it based on the type of line
     while((l = get_line_type(in)) != END_OF_FILE){
         edge e;
+        //if the line is an edge, read the edge and add it to the edge list
         switch(l){
             case token::EDGE:
                 e = read_edge(in);
